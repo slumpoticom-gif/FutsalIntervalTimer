@@ -7,3 +7,5 @@ button,input{font:inherit}.app-shell{width:min(720px,100%);margin:auto;padding:1
 #resetButton{display:block;width:100%;min-height:68px;margin-top:12px;padding:10px 18px;font-size:1.15rem}
 
 .version-footer{width:min(720px,100%);margin:4px auto 0;padding:0 16px calc(14px + env(safe-area-inset-bottom));text-align:center;color:var(--muted);font-size:.75rem;letter-spacing:.08em;opacity:.82}
+
+.help-nav{width:min(720px,100%);margin:18px auto 0;padding:0 16px;text-align:center}.install-guide-link{display:block;min-height:48px;padding:13px 16px;border:1px solid var(--line);border-radius:14px;color:var(--text);background:rgba(255,255,255,.07);font-weight:800;text-decoration:none}.install-guide-link:focus-visible{outline:3px solid #f8fafc;outline-offset:3px}
