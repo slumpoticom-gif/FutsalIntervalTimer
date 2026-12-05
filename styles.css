@@ -5,3 +5,5 @@ button,input{font:inherit}.app-shell{width:min(720px,100%);margin:auto;padding:1
 
 /* Full-width reset button, aligned with the primary start button */
 #resetButton{display:block;width:100%;min-height:68px;margin-top:12px;padding:10px 18px;font-size:1.15rem}
+
+.version-footer{width:min(720px,100%);margin:4px auto 0;padding:0 16px calc(14px + env(safe-area-inset-bottom));text-align:center;color:var(--muted);font-size:.75rem;letter-spacing:.08em;opacity:.82}
