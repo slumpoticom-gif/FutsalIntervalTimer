@@ -35,7 +35,7 @@
 
     <section class="controls" aria-label="タイマー操作">
       <button id="primaryButton" class="button primary" type="button">スタート</button>
-      <button id="resetButton" class="button danger reset-main" type="button">リセット</button>
+      <button id="resetButton" class="button danger" type="button">リセット</button>
     </section>
 
     <section id="settingsPanel" class="settings" hidden>
@@ -45,16 +45,17 @@
       </div>
       <div id="formError" class="form-error" role="alert" hidden></div>
       <div class="settings-grid">
-        <label class="setting-item preparation-item">準備（秒）<input id="preparationSeconds" type="number" inputmode="numeric" min="0" max="60" step="1" value="10"></label>
-        <label class="setting-item play-minute-item">プレー（分）<input id="playMinutes" type="number" inputmode="numeric" min="0" max="60" step="1" value="5"></label>
-        <label class="setting-item play-second-item">プレー（秒）<input id="playSeconds" type="number" inputmode="numeric" min="0" max="59" step="1" value="0"></label>
-        <label class="setting-item rest-minute-item">休憩（分）<input id="restMinutes" type="number" inputmode="numeric" min="0" max="30" step="1" value="1"></label>
-        <label class="setting-item rest-second-item">休憩（秒）<input id="restSeconds" type="number" inputmode="numeric" min="0" max="59" step="1" value="0"></label>
-        <label class="setting-item sets-item">セット数<input id="totalSets" type="number" inputmode="numeric" min="1" max="99" step="1" value="8"></label>
+        <label>準備（秒）<input id="preparationSeconds" type="number" inputmode="numeric" min="0" max="60" step="1" value="10"></label>
+        <label>プレー（分）<input id="playMinutes" type="number" inputmode="numeric" min="0" max="60" step="1" value="5"></label>
+        <label>プレー（秒）<input id="playSeconds" type="number" inputmode="numeric" min="0" max="59" step="1" value="0"></label>
+        <label>休憩（分）<input id="restMinutes" type="number" inputmode="numeric" min="0" max="30" step="1" value="1"></label>
+        <label>休憩（秒）<input id="restSeconds" type="number" inputmode="numeric" min="0" max="59" step="1" value="0"></label>
+        <label>セット数<input id="totalSets" type="number" inputmode="numeric" min="1" max="99" step="1" value="8"></label>
       </div>
       <label class="range-row">音量 <output id="volumeOutput">80%</output><input id="volume" type="range" min="0" max="100" step="5" value="80"></label>
       <div class="switch-list">
         <label class="switch-row"><span>残り5秒の予告音</span><input id="countdownSound" type="checkbox" checked></label>
+        
         <label class="switch-row"><span>実行中の画面消灯防止</span><input id="wakeLock" type="checkbox" checked></label>
       </div>
       <p id="capabilityStatus" class="capability-status"></p>
